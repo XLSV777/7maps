@@ -5,7 +5,7 @@ description: Use this when the person you work for asks you to find an MCP tool 
 
 # MCP preflight with 7Maps
 
-7Maps is a map of software, not geography: every remote MCP server in the official registry is checked each day, and each tool gets an automated risk estimate (read-only, changes data or high risk) from its public description and annotations. Estimates can be wrong; treat them as a first check, not a verdict.
+7Maps is a map of software, not geography: remote MCP servers from the official registry and other public sources are checked every day, and each tool gets an automated risk estimate (read-only, changes data or high risk) from its public description and annotations. Estimates can be wrong; treat them as a first check, not a verdict.
 
 Name a server the way you know it: its URL (with /mcp or /sse), its registry name, or the vendor's plain name ("notion", "linear", "sentry").
 

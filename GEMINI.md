@@ -1,6 +1,6 @@
 # MCP preflight with 7Maps
 
-7Maps is a map of software, not geography: it checks every remote MCP server in the official registry each day, and gives each tool an automated risk estimate (read-only, needs approval or high risk) that can be wrong.
+7Maps is a map of software, not geography: it checks remote MCP servers from the official registry and other public sources every day, and gives each tool an automated risk estimate (read-only, needs approval or high risk) that can be wrong.
 
 1. Looking for a tool that does a job: call `find_tool` with the job in plain words (no charge).
 2. Choosing a server for a task: call `route` with the task in plain words. Use the returned server and tool; keep the alternatives as fallbacks and skip the servers listed under avoid.
