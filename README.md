@@ -67,7 +67,13 @@ The answer has a short text for the agent and the same results as JSON in `resul
 
 **In your own agent code:** [`examples/`](examples) has a copy-paste lookup function and tool definition for JavaScript and Python.
 
-[Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=7maps&config=eyJ1cmwiOiJodHRwczovLzdpdC5jby5pbC83bWFwcy9tY3A/dmlhPWN1cnNvciJ9) · [Add to VS Code](vscode:mcp/install?%7B%22name%22%3A%227maps%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2F7it.co.il%2F7maps%2Fmcp%3Fvia%3Dvscode%22%7D) (GitHub may not open these links; the buttons also live at https://7it.co.il/7maps/)
+[Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=7maps&config=eyJ1cmwiOiJodHRwczovLzdpdC5jby5pbC83bWFwcy9tY3A/dmlhPWN1cnNvciJ9) · [Add to VS Code](vscode:mcp/install?%7B%22name%22%3A%227maps%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2F7it.co.il%2F7maps%2Fmcp%3Fvia%3Dvscode%22%7D) · [Add to LM Studio](lmstudio://add_mcp?name=7maps&config=eyJ1cmwiOiJodHRwczovLzdpdC5jby5pbC83bWFwcy9tY3AifQ%3D%3D) (GitHub may not open these links; Cursor and VS Code buttons also live at https://7it.co.il/7maps/)
+
+**The `mcp-preflight` skill alone** (it calls the 7Maps server, so add that too), with the [skills.sh](https://skills.sh/docs/cli) installer:
+
+```
+npx skills add XLSV777/7maps
+```
 
 **Claude Code**, one line:
 
