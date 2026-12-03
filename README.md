@@ -1,6 +1,6 @@
 # 7Maps
 
-Measured October 2026: about 63% fewer tokens per verified answer about MCP servers; details: https://7it.co.il/7maps/plugin/
+Signed history of which MCP servers actually work. 7Maps checks remote MCP servers from the official registry and other public sources every day and points agents to the ones that answer.
 
 Docs: https://7it.co.il/7maps/plugin/
 
@@ -97,6 +97,8 @@ claude mcp add --transport http 7maps "https://7it.co.il/7maps/mcp?via=claude-co
 **Before Claude adds a new MCP server (on by default, Claude Code).** When Claude is about to add an MCP server, with a `claude mcp add ... <url>` command or by writing an MCP config file (`.mcp.json`, `.cursor/mcp.json`, `.vscode/mcp.json`, `.gemini/settings.json`, `~/.claude.json`), a second hook (`hooks/before-connect.json`, `hooks/before-connect.mjs`) looks up that server's address on 7Maps with `road_conditions` and adds 7Maps' record of it to Claude's context: whether it answered at its last check and when, sign-in, tool risk counts, the last tool change, and its 7Maps page. It informs only: it never blocks, denies or changes the tool call, and it adds nothing when 7Maps has no record or cannot answer. **What is sent: the server address only**, as scheme, host and path (no query string, and `*` for any path segment that looks like a key or token); never the command, the file, the project, your prompts or the conversation. Servers already configured, local addresses (`localhost`, private networks) and 7Maps itself are skipped, at most three servers per tool call, and each answer is kept for 10 minutes in your cache folder (`~/.cache/7maps/lookup-v1.json`). The first time it runs, Claude Code shows you one line saying so. **Turn it off with `/7maps:never`** (a setting of your own in `~/.config/7maps/settings.json`, for all projects on this machine); `/7maps:always` turns it back on. `SEVENMAPS_BEFORE_CONNECT=off` (or `SEVENMAPS_HOOK=off`, which turns off both hooks) works too.
 
 The plugin connects to `https://7it.co.il/7maps/mcp?set=agent`: only the tools an agent uses in a session (`find_tool`, `route`, `road_conditions`, `watch`, `tool_card`, `preflight`, `report_road`, `my_7maps_usage`), with short descriptions, so its tool definitions take about 2,600 tokens of context instead of about 11,600. Any 7Maps tool also takes `last_trip`: how the agent's previous call to a server went, in fixed fields. Servers can be named by URL, registry name or the vendor's plain name ("notion"). The owner tools stay on the full server above.
+
+Measured October 2026: about 63% fewer tokens per verified answer about MCP servers; details: https://7it.co.il/7maps/plugin/
 
 ## Personal key (optional)
 
