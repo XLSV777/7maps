@@ -65,6 +65,8 @@ The answer has a short text for the agent and the same results as JSON in `resul
 
 ## Use it
 
+**In your own agent code:** [`examples/`](examples) has a copy-paste lookup function and tool definition for JavaScript and Python.
+
 [Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=7maps&config=eyJ1cmwiOiJodHRwczovLzdpdC5jby5pbC83bWFwcy9tY3A/dmlhPWN1cnNvciJ9) · [Add to VS Code](vscode:mcp/install?%7B%22name%22%3A%227maps%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2F7it.co.il%2F7maps%2Fmcp%3Fvia%3Dvscode%22%7D) (GitHub may not open these links; the buttons also live at https://7it.co.il/7maps/)
 
 **Claude Code**, one line:
